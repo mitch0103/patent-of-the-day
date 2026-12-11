@@ -1,10 +1,14 @@
 """Turn one page of a USPTO patent PDF into a cropped, e-ink-ready drawing."""
-import subprocess, pathlib
+import re, subprocess, pathlib
 import numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]; CACHE = ROOT / "cache"
+
+def pdf_pages(pdf):
+    out = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True).stdout
+    return int(re.search(r"Pages:\s+(\d+)", out).group(1))
 
 def page_image(pdf, page, dpi=72):
     out = CACHE / "pages" / f"{pathlib.Path(pdf).stem}-p{page}-{dpi}"

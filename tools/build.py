@@ -1,78 +1,114 @@
-"""Fetch, verify, crop and render the batch. Prints one compact line per patent."""
-import sys, json, re, pathlib, subprocess, time, datetime, random
+"""Verify and crop picks. Prints one line per patent it processes.
+
+  python3 tools/build.py              build every pick that has no verified record yet
+  python3 tools/build.py 6469 8080    build these again (after changing a crop in data/overrides.json)
+
+A new pick is verified against the USPTO's own copy of the patent: the number and the grant date are read
+off the document by OCR and two pages must agree; the title and the inventor's surname must be printed on it.
+"""
+import sys, json, re, pathlib, datetime
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parent
-sys.path.insert(0, str(HERE)); sys.path.insert(0, str(ROOT / "data"))
-import fetch, drawing
+sys.path.insert(0, str(HERE))
+import fetch, drawing, sheet
 from PIL import ImageDraw
-DISPLAY = json.loads((ROOT / "data" / "display.json").read_text())
-WORK = ROOT / "work"; WORK.mkdir(exist_ok=True)
+DATA = ROOT / "data"; DRAW = ROOT / "drawings"
 MON = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
-MONTHS = ["JANUARY", "FEBRUARY", "MARCH", "APRIL", "MAY", "JUNE", "JULY", "AUGUST", "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER"]
 
-def uspto_pdf(num):
-    key = num if not num.isdigit() else num.zfill(7)
-    dest = fetch.CACHE / "pdf" / f"{key}.pdf"
-    return fetch._get(f"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/{key}", dest)
+def load(name, default):
+    p = DATA / name
+    return json.loads(p.read_text()) if p.exists() else default
 
-def nice_name(n):
-    n = re.sub(r"\s+", " ", n).strip()
-    return n.title() if n.isupper() else n
-
-def inventors_line(names):
-    names = [nice_name(n) for n in names]
-    if not names: return ""
-    if len(names) == 1: return names[0]
-    if len(names) == 2: return f"{names[0]} and {names[1]}"
-    return f"{names[0]} et al."
+def save(name, obj): (DATA / name).write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n")
 
 def commas(num): return f"{int(num):,}" if num.isdigit() else num
 
-def process(c, overrides):
-    num, kws, year, theme, body, note = c
-    rec = fetch.record("US" + num)
-    title = re.sub(r"\s+", " ", rec["title"]).strip(); issued = rec["issued"]
-    disp = DISPLAY.get(num, {})
-    raw_html = (fetch.CACHE / f"US{num}.html").read_text(encoding="utf-8", errors="replace").lower()
-    if "title" in disp and not rec["inventors"] and all(w.lower() in raw_html for w in disp["title"].split("-")): title = disp["title"]
-    ok_kw = any(k in title.lower() for k in kws); ok_year = issued.startswith(str(year))
-    ok_num = num in rec["number_raw"].replace(",", "")
-    if not (ok_kw and ok_year and ok_num):
-        return {"num": num, "ok": False, "why": f"kw={ok_kw} year={ok_year} num={ok_num} title={title[:50]!r} issued={issued}"}
-    pdf = uspto_pdf(num); o = overrides.get(num, {})
-    npages = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True).stdout).group(1))
-    page = o.get("page")
-    if page is None:
-        start = 2 if year >= 1971 else 1; page = start
-        for p in range(start, min(npages, start + 3) + 1):
-            if drawing.text_score(drawing.page_image(pdf, p))[0] < 0.72: page = p; break
-    im = drawing.page_image(pdf, page)
+def drawing_page(pdf, year, o):
+    """The page to draw from: the override, else the first page that is a drawing sheet and not text."""
+    if o.get("page"): return o["page"]
+    start = 2 if year >= 1971 else 1
+    for p in range(start, min(drawing.pdf_pages(pdf), start + 3) + 1):
+        if drawing.text_score(drawing.page_image(pdf, p))[0] < 0.72: return p
+    return start
+
+def crop_box(im, o):
+    if "frac" in o: box = (o["frac"][0] * im.width, o["frac"][1] * im.height, o["frac"][2] * im.width, o["frac"][3] * im.height)
+    elif "box" in o: box = tuple(o["box"])
+    elif o.get("mode") == "all": box = drawing.all_ink_box(im, skip_top=o.get("skip_top", 0.09))
+    else: box = drawing.main_figure_box(im, skip_top=o.get("skip_top", 0.09))
+    if "sub" in o:
+        x0, y0, x1, y1 = box; w, h = x1 - x0, y1 - y0; a, b, c, d = o["sub"]
+        box = (int(x0 + a * w), int(y0 + b * h), int(x0 + c * w), int(y0 + d * h))
+    return tuple(int(v) for v in box)
+
+def draw(num, year, o):
+    """Crop the figure and save drawings/NUM.png. Returns the fields that describe the crop."""
+    pdf = fetch.pdf(num); page = drawing_page(pdf, year, o); im = drawing.page_image(pdf, page)
     if "erase" in o:   # white out neighbouring figures: boxes as fractions of the page
         im = im.copy(); pen = ImageDraw.Draw(im); pw, ph = im.size
         for ex0, ey0, ex1, ey1 in o["erase"]: pen.rectangle([int(ex0 * pw), int(ey0 * ph), int(ex1 * pw), int(ey1 * ph)], fill="white")
-    box = tuple(o["box"]) if "box" in o else (drawing.all_ink_box(im, skip_top=o.get("skip_top", 0.09)) if o.get("mode") == "all" else drawing.main_figure_box(im, skip_top=o.get("skip_top", 0.09)))
-    if "sub" in o:
-        x0, y0, x1, y1 = box; w, h = x1 - x0, y1 - y0; a, b, c2, d2 = o["sub"]
-        box = (int(x0 + a * w), int(y0 + b * h), int(x0 + c2 * w), int(y0 + d2 * h))
-    png = WORK / f"{num}.png"
-    size, f, k = drawing.prepare(im, box, png, rotate=o.get("rotate", 0), gamma=o.get("gamma", 2.0), thicken=o.get("thicken"))
+    box = crop_box(im, o); DRAW.mkdir(exist_ok=True)
+    size, f, k = drawing.prepare(im, box, DRAW / f"{num}.png", rotate=o.get("rotate", 0), gamma=o.get("gamma", 2.0), thicken=o.get("thicken"))
+    return {"drawing": f"drawings/{num}.png", "page": page, "pages": drawing.pdf_pages(pdf), "box": list(box), "scale": f, "img": list(size)}
+
+def verify(p):
+    """Check a new pick against the document itself. Returns (problems, grant date)."""
+    num = p["num"]; why = []
+    for k in ("granted", "title", "inventor", "caption", "note"):
+        if not p.get(k): why.append(f"pick has no {k}")
+    if why: return why, None
+    info = sheet.read(num); issued = sheet.granted(info); loose = sheet.granted(info, strict=False)
+    if issued is None and loose:   # only one page gave a date: accept it if the patents numbered next to this one print the same date
+        same = 0
+        for n in (int(num) + 1, int(num) - 1, int(num) + 2, int(num) - 2):
+            try: same += sheet.granted(sheet.read(str(n)), strict=False) == loose
+            except Exception: pass
+            if same >= 2: issued = loose; break
+    if info["number_pages"] < 1: why.append("the patent number could not be read on the first pages")
+    if issued is None: why.append(f"the pages do not agree on one grant date: {info['votes']}")
+    elif issued != p["granted"]: why.append(f"OCR of the document reads {issued}, the pick says {p['granted']}. Look at the heading again, enlarged; do not change the pick just to match")
+    if datetime.date.fromisoformat(p["granted"]).weekday() != 1: why.append(f"{p['granted']} is not a Tuesday, and patents are granted on Tuesdays")
+    by_number = sheet.year_by_number(num)
+    if by_number != int(p["granted"][:4]): why.append(f"patent numbers this high were granted in {by_number}, not {p['granted'][:4]}")
+    words = re.findall(r"[A-Za-z]{4,}", p["title"]); seen = [w for w in words if sheet.has_word(info["text"], w)]
+    if words and len(seen) * 2 < len(words): why.append(f"most title words are not printed on the document: {[w for w in words if w not in seen]}")
+    names = sheet.surnames(p["inventor"])
+    if not any(sheet.has_word(info["text"], s) for s in names): why.append(f"no inventor surname of {names} is printed on the document")
+    if p.get("by") == "weekly":
+        if p.get("date") != p["granted"][5:]: why.append(f"granted {p['granted']}, which is not {p.get('date')}")
+        if p["granted"] >= "1980": why.append("weekly picks must be granted before 1980")
+    return why, issued
+
+def process(p, old, overrides):
+    num = p["num"]; o = overrides.get(num, {})
+    if old and old.get("ok"):   # verified before: only the drawing is made again
+        r = dict(old); r.update(draw(num, r["year"], o)); return r
+    why, issued = verify(p)
+    if why: return {"num": num, "ok": False, "why": "; ".join(why)}
     y, m, d = (int(x) for x in issued.split("-"))
-    return {"num": num, "ok": True, "title": title, "issued": issued, "inventors": [nice_name(n) for n in rec["inventors"]],
-            "inventor_line": disp.get("inventor") or inventors_line(rec["inventors"]),
-            "surnames_in_record": all(t.lower().strip(".") in raw_html for t in re.findall(r"[A-Z][a-z]{3,}", disp.get("inventor", ""))), "theme": theme, "body": body, "note": note, "drawing": f"work/{num}.png",
-            "page": page, "pages": npages, "box": [int(v) for v in box], "scale": f, "img": list(size),
-            "granted_label": f"{MON[m-1]} {d}, {y}", "mmdd": f"{m:02d}-{d:02d}", "year": y, "number_label": commas(num)}
+    r = {"num": num, "ok": True, "by": p.get("by", "hand"), "title": p["title"], "issued": issued, "inventor_line": p["inventor"],
+         "checked": "uspto document", "theme": p.get("theme", ""), "body": p["caption"], "note": p["note"],
+         "granted_label": f"{MON[m-1]} {d}, {y}", "mmdd": f"{m:02d}-{d:02d}", "year": y, "number_label": commas(num)}
+    r.update(draw(num, y, o)); return r
+
+def main(argv):
+    picks = load("picks.json", []); overrides = load("overrides.json", {})
+    done = {r["num"]: r for r in load("batch.json", [])}; only = set(argv)
+    unknown = only - {p["num"] for p in picks}
+    if unknown: sys.exit(f"not in data/picks.json: {sorted(unknown)}")
+    out = []; failed = 0
+    for p in picks:
+        old = done.get(p["num"]); fresh = bool(old and old.get("ok") and (ROOT / old["drawing"]).exists())
+        if (only and p["num"] not in only) or (not only and fresh):
+            if old:
+                if old.get("ok"): old.update(theme=p.get("theme", ""), body=p["caption"], note=p["note"], by=p.get("by", "hand"))
+                out.append(old)
+            continue
+        try: r = process(p, old, overrides)
+        except Exception as e: r = {"num": p["num"], "ok": False, "why": f"{type(e).__name__}: {str(e)[:140]}"}
+        out.append(r); failed += not r["ok"]
+        print(("OK  " if r["ok"] else "FAIL"), r["num"].rjust(8), (f'{r["issued"]} p{r["page"]}/{r["pages"]} x{r["scale"]} {r["img"]} {r["inventor_line"][:34]:34} | {r["title"][:44]}' if r["ok"] else r["why"]))
+    save("batch.json", out)
+    return 1 if failed else 0
 
 if __name__ == "__main__":
-    from candidates import C
-    ov_path = ROOT / "data" / "overrides.json"
-    overrides = json.loads(ov_path.read_text()) if ov_path.exists() else {}
-    only = set(sys.argv[1:]); out = []
-    for c in C:
-        if only and c[0] not in only: continue
-        try: r = process(c, overrides)
-        except Exception as e: r = {"num": c[0], "ok": False, "why": f"error {type(e).__name__}: {str(e)[:80]}"}
-        out.append(r)
-        print(("OK  " if r["ok"] else "FAIL"), r["num"].rjust(8), (f'{r["issued"]} p{r["page"]}/{r["pages"]} x{r["scale"]} {r["img"]} {r["inventor_line"][:30]:30} names_ok={r["surnames_in_record"]} | {r["title"][:44]}' if r["ok"] else r["why"]))
-    prev = {r["num"]: r for r in json.loads((WORK / "batch.json").read_text())} if (WORK / "batch.json").exists() and only else {}
-    for r in out: prev[r["num"]] = r
-    (WORK / "batch.json").write_text(json.dumps(list(prev.values()) if only else out, indent=1))
+    sys.exit(main(sys.argv[1:]))

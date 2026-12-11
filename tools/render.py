@@ -1,7 +1,11 @@
 """Render one 800x480 Patent of the Day screen to a 4-gray PNG."""
-import sys, json, html, re, pathlib, base64
+import sys, json, html, re, pathlib, base64, subprocess
 from playwright.sync_api import sync_playwright
 from PIL import Image
+
+LOOK = 1   # raise this number when the layout changes, so every day is rendered again
+CHROME = "/usr/bin/google-chrome"
+FONT = "TeX Gyre Schola"
 
 CSS = """
 *{box-sizing:border-box}
@@ -52,8 +56,11 @@ def quantize4(src, dst):
 
 class Renderer:
     def __enter__(self):
+        have = subprocess.run(["fc-match", "-f", "%{family}", FONT], capture_output=True, text=True).stdout
+        if FONT not in have: raise RuntimeError(f"font {FONT!r} is not installed (fc-match gave {have!r}); screens would not match")
         self.pw = sync_playwright().start()
-        self.b = self.pw.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox", "--disable-background-networking", "--disable-component-update", "--no-first-run"])
+        exe = {"executable_path": CHROME} if pathlib.Path(CHROME).exists() else {}
+        self.b = self.pw.chromium.launch(**exe, args=["--no-sandbox", "--disable-background-networking", "--disable-component-update", "--no-first-run"])
         self.pg = self.b.new_page(viewport={"width": 800, "height": 480}, device_scale_factor=1); return self
     def __exit__(self, *a):
         self.b.close(); self.pw.stop()
