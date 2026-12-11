@@ -1,11 +1,21 @@
 """Lay out the year and render every day's screen into screens/ and days/."""
-import sys, json, pathlib, datetime, random
+import sys, json, html, pathlib, datetime, random
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parent; WORK = ROOT / "work"
 sys.path.insert(0, str(HERE))
 from render import Renderer
 MONTHS = ["JANUARY", "FEBRUARY", "MARCH", "APRIL", "MAY", "JUNE", "JULY", "AUGUST", "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER"]
 BASE = "https://mitch0103.github.io/patent-of-the-day"   # change if the repo moves to another account
 # When two patents share a grant date, this one gets the anniversary.
+ALL_PAGE = """<!doctype html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Patent of the Day: every patent</title>
+<style>body{margin:0;padding:16px;background:#e9e6df;font-family:Georgia,serif;color:#333}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:18px;max-width:1700px;margin:auto}
+figure{margin:0}img{width:100%;height:auto;background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.2);display:block}figcaption{font-size:13px;padding:6px 2px}</style>
+<main>
+CARDS
+</main>
+"""
 PREFER = {"12-28": "3999756", "05-22": "6469", "06-17": "430388", "08-22": "5443036", "10-18": "2485039"}
 
 def screen(r, mmdd):
@@ -62,5 +72,12 @@ if __name__ == "__main__":
             "granted": r["issued"], "theme": r["theme"], "caption": r["body"], "note": r["note"], "pdf_page": r["page"], "crop_box": r["box"]} for r in batch], indent=1) + "\n")
         counts = {}
         for n in plan.values(): counts[n] = counts.get(n, 0) + 1
+        # all.html: one screen per patent, for reading through the whole set
+        show = {}
+        for d, n in plan.items():
+            if by[n]["mmdd"] == d or n not in show: show[n] = d
+        cards = "\n".join(f'<figure><img loading="lazy" width="800" height="480" src="screens/{d}.png" alt="{html.escape(by[n]["title"])}">'
+                          f'<figcaption>No. {by[n]["number_label"]} \u00b7 on screen {counts[n]} days a year</figcaption></figure>' for n, d in sorted(show.items(), key=lambda kv: kv[1]))
+        (ROOT / "all.html").write_text(ALL_PAGE.replace("CARDS", cards))
         print("days", len(plan), "patents", len(counts), "shows each", min(counts.values()), "to", max(counts.values()),
               "on-this-day", sum(1 for d, n in plan.items() if by[n]["mmdd"] == d), "overflow", bad)
