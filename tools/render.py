@@ -67,7 +67,9 @@ class Renderer:
     def render(self, d, drawing, out_png):
         out_png = pathlib.Path(out_png); raw = out_png.with_suffix(".raw.png")
         self.pg.set_content(build_html(d, drawing)); self.pg.wait_for_timeout(120)
-        over = self.pg.evaluate("(()=>{const t=document.querySelector('.text');return t.scrollHeight-t.clientHeight})()")
+        # more than 0 means it does not fit: the text overflows, or the caption comes within 10px of the note
+        over = self.pg.evaluate("""(()=>{const t=document.querySelector('.text'),b=[...document.querySelectorAll('.body')].pop(),n=document.querySelector('.note');
+            const gap=(b&&n)?n.getBoundingClientRect().top-b.getBoundingClientRect().bottom:99; return Math.max(t.scrollHeight-t.clientHeight,10-gap)})()""")
         self.pg.screenshot(path=str(raw)); quantize4(raw, out_png); raw.unlink(); return over
 
 if __name__ == "__main__":
