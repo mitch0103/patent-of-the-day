@@ -1,0 +1,1 @@
+# patent-of-the-day
