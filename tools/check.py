@@ -46,10 +46,11 @@ for d in days:
     if e is None: continue
     r = records.get(e["num"], {})
     if not need(r.get("ok"), f"{d}: shows {e['num']}, which is not verified"): continue
-    kind = e.get("kind"); need(kind in ("keeper", "filler", "weekly"), f"{d}: unknown kind {kind}")
+    kind = e.get("kind"); need(kind in ("keeper", "filler", "weekly", "special"), f"{d}: unknown kind {kind}")
+    if planner.SPECIAL.get(d) in records: need(kind == "special" and e["num"] == planner.SPECIAL[d], f"{d}: is a fixed day for {planner.SPECIAL[d]}")
     need((kind == "weekly") == (r.get("by") == "weekly"), f"{d}: kind {kind} does not fit a {r.get('by')} pick")
     if kind in ("keeper", "weekly"): need(r["mmdd"] == d, f"{d}: {e['num']} was granted on {r['mmdd']}")
-    if d in on_date: need(kind == "keeper", f"{d}: belongs to a hand-built patent")
+    if d in on_date and d not in planner.SPECIAL: need(kind == "keeper", f"{d}: belongs to a hand-built patent")
     png = ROOT / "screens" / f"{d}.png"; jp = ROOT / "days" / f"{d}.json"
     if not need(png.exists() and jp.exists(), f"{d}: screen or day file is missing"): continue
     im = Image.open(png)

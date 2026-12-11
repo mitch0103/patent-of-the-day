@@ -51,4 +51,4 @@ Without an entry, the tools crop to the largest figure on the first drawing shee
 
 ## How the year is laid out
 
-`data/plan.json` holds the patent for each of the 366 days. Hand-built patents keep their own grant anniversaries. A weekly patent takes the date it was granted on and replaces whatever rotation filler was there. When the same date comes around a year later, the weekly run puts a new patent on it.
+`data/plan.json` holds the patent for each of the 366 days. Hand-built patents keep their own grant anniversaries. A few days are fixed by hand in `tools/plan.py`, and `plan.py week` reports those as needing nothing. A weekly patent takes the date it was granted on and replaces whatever rotation filler was there. When the same date comes around a year later, the weekly run puts a new patent on it.

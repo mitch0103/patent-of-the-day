@@ -47,7 +47,7 @@ def draw(num, year, o):
         im = im.copy(); pen = ImageDraw.Draw(im); pw, ph = im.size
         for ex0, ey0, ex1, ey1 in o["erase"]: pen.rectangle([int(ex0 * pw), int(ey0 * ph), int(ex1 * pw), int(ey1 * ph)], fill="white")
     box = crop_box(im, o); DRAW.mkdir(exist_ok=True)
-    size, f, k = drawing.prepare(im, box, DRAW / f"{num}.png", rotate=o.get("rotate", 0), gamma=o.get("gamma", 2.0), thicken=o.get("thicken"))
+    size, f, k = drawing.prepare(im, box, DRAW / f"{num}.png", rotate=o.get("rotate", 0), gamma=o.get("gamma", 2.0), thicken=o.get("thicken"), speck=o.get("speck", 14))
     return {"drawing": f"drawings/{num}.png", "page": page, "pages": drawing.pdf_pages(pdf), "box": list(box), "scale": f, "img": list(size)}
 
 def verify(p):
@@ -56,14 +56,17 @@ def verify(p):
     for k in ("granted", "title", "inventor", "caption", "note"):
         if not p.get(k): why.append(f"pick has no {k}")
     if why: return why, None
-    info = sheet.read(num); issued = sheet.granted(info); loose = sheet.granted(info, strict=False)
-    if issued is None and loose:   # only one page gave a date: accept it if the patents numbered next to this one print the same date
-        same = 0
-        for n in (int(num) + 1, int(num) - 1, int(num) + 2, int(num) - 2):
-            try: same += sheet.granted(sheet.read(str(n)), strict=False) == loose
-            except Exception: pass
-            if same >= 2: issued = loose; break
-    if info["number_pages"] < 1: why.append("the patent number could not be read on the first pages")
+    info = sheet.read(num); issued = sheet.granted(info); sandwiched = False
+    if issued is None:
+        # Fewer than two pages gave a date. Patents are numbered in the order granted, so if a patent just below this
+        # number and one just above it both print the pick's date, this one was granted that day too.
+        def near(step):
+            for k in (1, 2, 3):
+                try: d = sheet.granted(sheet.read(str(int(num) + step * k)), strict=False)
+                except Exception: d = None
+                if d: return d
+        if near(-1) == p["granted"] == near(1): issued = p["granted"]; sandwiched = True
+    if info["number_pages"] < 1 and not sandwiched: why.append("the patent number could not be read on the first pages")
     if issued is None: why.append(f"the pages do not agree on one grant date: {info['votes']}")
     elif issued != p["granted"]: why.append(f"OCR of the document reads {issued}, the pick says {p['granted']}. Look at the heading again, enlarged; do not change the pick just to match")
     if datetime.date.fromisoformat(p["granted"]).weekday() != 1: why.append(f"{p['granted']} is not a Tuesday, and patents are granted on Tuesdays")

@@ -10,6 +10,10 @@ HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parent; DATA = ROOT 
 BASE_YEAR = 2026
 # When two hand-built patents share a grant date, this one takes the date in BASE_YEAR and they alternate after that.
 PREFER = {"12-28": "3999756", "05-22": "6469", "06-17": "430388", "08-22": "5443036", "10-18": "2485039"}
+# A hand-built patent shown every year on a fixed day that is not its anniversary. The weekly run leaves these days alone.
+SPECIAL = {"12-24": "5523741"}
+# Rotation days at the turn of the year, chosen by hand. The weekly run replaces them when it next comes around.
+OPENING = {"12-27": "5443036", "12-29": "6469", "12-30": "468258", "01-03": "1426824", "01-06": "430388", "01-07": "2741146", "01-08": "2485039", "01-09": "3287649"}
 
 def days():
     out = []; day = datetime.date(2028, 1, 1)
@@ -40,8 +44,10 @@ def refill(plan, batch):
     pinned = {d: nums[0] for d, nums in on_date(batch).items()}
     last = {r["num"]: -999 - i for i, r in enumerate(order)}; new = {}
     for i, d in enumerate(ds):
-        if d in pinned: n = pinned[d]; kind = "keeper"
+        if SPECIAL.get(d) in by: n = SPECIAL[d]; kind = "special"
+        elif d in pinned: n = pinned[d]; kind = "keeper"
         elif plan.get(d, {}).get("kind") == "weekly" and plan[d]["num"] in batch: new[d] = plan[d]; continue
+        elif OPENING.get(d) in by: n = OPENING[d]; kind = "filler"
         else:
             def soon(num):   # not in the week before its own anniversary
                 j = idx[by[num]["mmdd"]]; return pinned.get(by[num]["mmdd"]) == num and 0 < (j - i) % 366 <= 8
@@ -54,7 +60,10 @@ def week(plan, batch, today):
     keep = on_date(batch); need = []
     for k in range(7, 14):
         day = today + datetime.timedelta(days=k); d = day.strftime("%m-%d"); label = day.strftime("%a %b %d %Y")
-        if d in keep:
+        if SPECIAL.get(d) in batch:
+            n = SPECIAL[d]; plan[d] = {"num": n, "kind": "special"}
+            print(f"{d}  {label}  fixed day: {batch[n]['number_label']} {batch[n]['title']}. Nothing to add.")
+        elif d in keep:
             n = keep[d][(day.year - BASE_YEAR) % len(keep[d])]; plan[d] = {"num": n, "kind": "keeper"}
             print(f"{d}  {label}  hand-built: {batch[n]['number_label']} {batch[n]['title']}. Nothing to add.")
         else:
@@ -67,7 +76,7 @@ def assign(plan, batch, d, num):
     if r is None: sys.exit(f"{num} has no verified record: run tools/build.py {num}")
     if r.get("by") != "weekly": sys.exit(f"{num} is a hand-built patent; only weekly picks are assigned by hand")
     if r["mmdd"] != d: sys.exit(f"{num} was granted on {r['mmdd']}, not {d}")
-    if d in on_date(batch): sys.exit(f"{d} belongs to a hand-built patent")
+    if d in on_date(batch) or d in SPECIAL: sys.exit(f"{d} belongs to a hand-built patent")
     plan[d] = {"num": num, "kind": "weekly"}
 
 if __name__ == "__main__":
