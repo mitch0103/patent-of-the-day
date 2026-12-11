@@ -508,5 +508,107 @@
    2066,
    1701
   ]
+ },
+ {
+  "number": "1,288,442",
+  "title": "Ice-cream-bricking machine",
+  "inventor": "Edward J. Retzbach",
+  "granted": "1918-12-17",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "Three cylinders of semi-frozen ice cream, each a different flavor, are pressed by pistons through a partitioned form into a waiting box. The layers unite into one brick, untouched by human hands.",
+  "note": "Chilled by brine above and warmed below, so the ice cream does not freeze before it is told to.",
+  "pdf_page": 1,
+  "crop_box": [
+   498,
+   654,
+   1728,
+   3063
+  ]
+ },
+ {
+  "number": "1,477,559",
+  "title": "Combined drawer-locking device and ironing board for wardrobe trunks",
+  "inventor": "Ben M. Hamlin",
+  "granted": "1923-12-18",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "An ironing board that stands upright across the drawers of a wardrobe trunk and locks them shut. Unlocked, it swings level, hooked to the top drawer and propped on its own leg.",
+  "note": "The drawers are secure only so long as nothing needs ironing.",
+  "pdf_page": 1,
+  "crop_box": [
+   494,
+   698,
+   1900,
+   1928
+  ]
+ },
+ {
+  "number": "251,127",
+  "title": "Picture-feeding device for magic lanterns",
+  "inventor": "Edward J. Muybridge",
+  "granted": "1881-12-20",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "A picture-holder for a magic lantern in which the pictures stand one upon another in upright slideways. When the one on view is released it drops away and the next falls into its place.",
+  "note": "The change is instantaneous, sparing the audience a blank and dazzling screen.",
+  "pdf_page": 1,
+  "crop_box": [
+   290,
+   1644,
+   1811,
+   2849
+  ]
+ },
+ {
+  "number": "510,927",
+  "title": "Adding and registering machine",
+  "inventor": "William A. Neal",
+  "granted": "1893-12-19",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "Toothed disks numbered 0 to 99 are turned to a fixed gage-bar to add successive numbers, as amounts of sales. Each full turn of the units disk advances the hundreds disk one tooth. A separate dial adds fractions.",
+  "note": "Its operation, the specification asserts, will be apparent without employing examples.",
+  "pdf_page": 1,
+  "crop_box": [
+   352,
+   410,
+   1858,
+   2026
+  ]
+ },
+ {
+  "number": "595,806",
+  "title": "Envelop",
+  "inventor": "Samuel M. Edwards",
+  "granted": "1897-12-21",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "An envelope whose end flaps are folded into tearing strips of double thickness, each with a loose end to grasp. It may be opened at either end without instruments and without injury to the contents.",
+  "note": "In opening the ordinary kind, the inventor reports, the contents are often mutilated.",
+  "pdf_page": 1,
+  "crop_box": [
+   490,
+   588,
+   1548,
+   1235
+  ]
+ },
+ {
+  "number": "1,325,839",
+  "title": "Clothes-hanger",
+  "inventor": "Charles Fasel and William W. Garland",
+  "granted": "1919-12-23",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "A coat bar carrying a spring clamp for trousers or a skirt, its arms and springs bent from a single piece of wire. Drawn apart, the jaws lock open past dead center. Closed again, the springs hold the garment.",
+  "note": "Finger holds are placed at midlength, in case anyone is tempted to pull at the ends.",
+  "pdf_page": 1,
+  "crop_box": [
+   360,
+   559,
+   1811,
+   1768
+  ]
  }
 ]

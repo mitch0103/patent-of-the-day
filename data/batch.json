@@ -898,5 +898,185 @@
   "number_label": "5,443,036",
   "by": "hand",
   "checked": "google patents record"
+ },
+ {
+  "num": "1288442",
+  "ok": true,
+  "by": "weekly",
+  "title": "Ice-cream-bricking machine",
+  "issued": "1918-12-17",
+  "inventor_line": "Edward J. Retzbach",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "Three cylinders of semi-frozen ice cream, each a different flavor, are pressed by pistons through a partitioned form into a waiting box. The layers unite into one brick, untouched by human hands.",
+  "note": "Chilled by brine above and warmed below, so the ice cream does not freeze before it is told to.",
+  "granted_label": "Dec. 17, 1918",
+  "mmdd": "12-17",
+  "year": 1918,
+  "number_label": "1,288,442",
+  "drawing": "drawings/1288442.png",
+  "page": 1,
+  "pages": 13,
+  "box": [
+   498,
+   654,
+   1728,
+   3063
+  ],
+  "scale": 5.88,
+  "img": [
+   209,
+   410
+  ]
+ },
+ {
+  "num": "1477559",
+  "ok": true,
+  "by": "weekly",
+  "title": "Combined drawer-locking device and ironing board for wardrobe trunks",
+  "issued": "1923-12-18",
+  "inventor_line": "Ben M. Hamlin",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "An ironing board that stands upright across the drawers of a wardrobe trunk and locks them shut. Unlocked, it swings level, hooked to the top drawer and propped on its own leg.",
+  "note": "The drawers are secure only so long as nothing needs ironing.",
+  "granted_label": "Dec. 18, 1923",
+  "mmdd": "12-18",
+  "year": 1923,
+  "number_label": "1,477,559",
+  "drawing": "drawings/1477559.png",
+  "page": 1,
+  "pages": 5,
+  "box": [
+   494,
+   698,
+   1900,
+   1928
+  ],
+  "scale": 4.37,
+  "img": [
+   322,
+   282
+  ]
+ },
+ {
+  "num": "251127",
+  "ok": true,
+  "by": "weekly",
+  "title": "Picture-feeding device for magic lanterns",
+  "issued": "1881-12-20",
+  "inventor_line": "Edward J. Muybridge",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A picture-holder for a magic lantern in which the pictures stand one upon another in upright slideways. When the one on view is released it drops away and the next falls into its place.",
+  "note": "The change is instantaneous, sparing the audience a blank and dazzling screen.",
+  "granted_label": "Dec. 20, 1881",
+  "mmdd": "12-20",
+  "year": 1881,
+  "number_label": "251,127",
+  "drawing": "drawings/251127.png",
+  "page": 1,
+  "pages": 4,
+  "box": [
+   290,
+   1644,
+   1811,
+   2849
+  ],
+  "scale": 3.74,
+  "img": [
+   322,
+   406
+  ]
+ },
+ {
+  "num": "510927",
+  "ok": true,
+  "by": "weekly",
+  "title": "Adding and registering machine",
+  "issued": "1893-12-19",
+  "inventor_line": "William A. Neal",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "Toothed disks numbered 0 to 99 are turned to a fixed gage-bar to add successive numbers, as amounts of sales. Each full turn of the units disk advances the hundreds disk one tooth. A separate dial adds fractions.",
+  "note": "Its operation, the specification asserts, will be apparent without employing examples.",
+  "granted_label": "Dec. 19, 1893",
+  "mmdd": "12-19",
+  "year": 1893,
+  "number_label": "510,927",
+  "drawing": "drawings/510927.png",
+  "page": 1,
+  "pages": 5,
+  "box": [
+   352,
+   410,
+   1858,
+   2026
+  ],
+  "scale": 4.68,
+  "img": [
+   322,
+   346
+  ]
+ },
+ {
+  "num": "595806",
+  "ok": true,
+  "by": "weekly",
+  "title": "Envelop",
+  "issued": "1897-12-21",
+  "inventor_line": "Samuel M. Edwards",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "An envelope whose end flaps are folded into tearing strips of double thickness, each with a loose end to grasp. It may be opened at either end without instruments and without injury to the contents.",
+  "note": "In opening the ordinary kind, the inventor reports, the contents are often mutilated.",
+  "granted_label": "Dec. 21, 1897",
+  "mmdd": "12-21",
+  "year": 1897,
+  "number_label": "595,806",
+  "drawing": "drawings/595806.png",
+  "page": 1,
+  "pages": 3,
+  "box": [
+   490,
+   588,
+   1548,
+   1235
+  ],
+  "scale": 3.29,
+  "img": [
+   322,
+   197
+  ]
+ },
+ {
+  "num": "1325839",
+  "ok": true,
+  "by": "weekly",
+  "title": "Clothes-hanger",
+  "issued": "1919-12-23",
+  "inventor_line": "Charles Fasel and William W. Garland",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A coat bar carrying a spring clamp for trousers or a skirt, its arms and springs bent from a single piece of wire. Drawn apart, the jaws lock open past dead center. Closed again, the springs hold the garment.",
+  "note": "Finger holds are placed at midlength, in case anyone is tempted to pull at the ends.",
+  "granted_label": "Dec. 23, 1919",
+  "mmdd": "12-23",
+  "year": 1919,
+  "number_label": "1,325,839",
+  "drawing": "drawings/1325839.png",
+  "page": 1,
+  "pages": 3,
+  "box": [
+   360,
+   559,
+   1811,
+   1768
+  ],
+  "scale": 4.51,
+  "img": [
+   322,
+   268
+  ]
  }
 ]
