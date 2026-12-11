@@ -1,0 +1,482 @@
+[
+ {
+  "number": "200,358",
+  "title": "Improvement in masks",
+  "inventor": "Frederick W. Thayer",
+  "granted": "1878-02-12",
+  "theme": "baseball",
+  "caption": "A wire cage for the face, adapted from a fencing mask, so that a catcher might stand closer to the batter and keep his teeth.",
+  "note": "The owner of this frame follows the Cubs and has wanted one for other reasons.",
+  "pdf_page": 1,
+  "crop_box": [
+   287,
+   823,
+   1093,
+   1785
+  ]
+ },
+ {
+  "number": "430,388",
+  "title": "Ball-bat",
+  "inventor": "Emile Kinst",
+  "granted": "1890-06-17",
+  "theme": "baseball",
+  "caption": "A bat with a curved, concave face, meant to put spin on the ball and make it harder to field. The game declined the improvement.",
+  "note": "Invented in Chicago. The Cubs have tried stranger things.",
+  "pdf_page": 1,
+  "crop_box": [
+   942,
+   643,
+   1370,
+   2629
+  ]
+ },
+ {
+  "number": "1,426,824",
+  "title": "Fielder's glove",
+  "inventor": "William L. Doak",
+  "granted": "1922-08-22",
+  "theme": "baseball",
+  "caption": "A fielder's glove with a laced web between the thumb and forefinger, forming a pocket. Before this, catching was largely a matter of pain tolerance.",
+  "note": "The owner of this frame still has his. It still does not help.",
+  "pdf_page": 1,
+  "crop_box": [
+   1045,
+   521,
+   2090,
+   1581
+  ]
+ },
+ {
+  "number": "3,999,756",
+  "title": "Tennis racket",
+  "inventor": "Howard Head",
+  "granted": "1976-12-28",
+  "theme": "tennis",
+  "caption": "A tennis racket with a much larger strung surface than the standard of its day, enlarging the area where a ball may be struck without embarrassment.",
+  "note": "The owner of this frame blames the racket regardless.",
+  "pdf_page": 2,
+  "crop_box": [
+   406,
+   387,
+   1181,
+   2367
+  ]
+ },
+ {
+  "number": "1,064,968",
+  "title": "Training-machine",
+  "inventor": "Claude Lauraine Hagen",
+  "granted": "1913-06-17",
+  "theme": "fitness",
+  "caption": "An endless belt on which a man may run any distance without leaving the room. Offered as training equipment and not as punishment, which had been its earlier use.",
+  "note": "The owner of this frame pays an entry fee to do this competitively.",
+  "pdf_page": 1,
+  "crop_box": [
+   326,
+   1848,
+   2018,
+   2579
+  ]
+ },
+ {
+  "number": "3,426,747",
+  "title": "Method and watch mechanism for actuation by a cardiac pulse",
+  "inventor": "Albert D. Herman and Herbert Marx",
+  "granted": "1969-02-11",
+  "theme": "fitness",
+  "caption": "A wristwatch that follows the wearer's pulse and sounds an alarm when the heart misbehaves. One of the inventors, Herbert \u201cZeppo\u201d Marx, is better known for his brothers.",
+  "note": "The owner of this frame checks his after every sled push.",
+  "pdf_page": 1,
+  "crop_box": [
+   348,
+   559,
+   1438,
+   1278
+  ]
+ },
+ {
+  "number": "504,038",
+  "title": "Clasp locker or unlocker for shoes",
+  "inventor": "Whitcomb L. Judson",
+  "granted": "1893-08-29",
+  "theme": "chicago",
+  "caption": "A sliding guide that closes a row of clasps in one motion, offered as a quicker way to fasten shoes. It jammed often and took twenty years to become the zipper.",
+  "note": "A Chicago invention. Like the owner of this frame, it worked there for a while and then moved on.",
+  "pdf_page": 1,
+  "crop_box": [
+   380,
+   677,
+   1626,
+   1353
+  ]
+ },
+ {
+  "number": "1,351,086",
+  "title": "Toy-cabin construction",
+  "inventor": "John Lloyd Wright",
+  "granted": "1920-08-31",
+  "theme": "chicago",
+  "caption": "Notched miniature logs from which a child may erect a cabin. The inventor's father was an architect of some note and is not mentioned.",
+  "note": "Structural review by a toddler is expected within the year.",
+  "pdf_page": 1,
+  "crop_box": [
+   444,
+   770,
+   1680,
+   1775
+  ]
+ },
+ {
+  "number": "355,139",
+  "title": "Dish-washing machine",
+  "inventor": "Josephine G. Cochran",
+  "granted": "1886-12-28",
+  "theme": "chicago",
+  "caption": "A wheel of wire racks turning inside a boiler while hot soapy water is pumped over the dishes. The inventor is said to have built it because the servants kept chipping her china.",
+  "note": "The owner of this frame loads his incorrectly.",
+  "pdf_page": 1,
+  "crop_box": [
+   110,
+   619,
+   1874,
+   2749
+  ]
+ },
+ {
+  "number": "6,469",
+  "title": "Buoying vessels over shoals",
+  "inventor": "Abraham Lincoln",
+  "granted": "1849-05-22",
+  "theme": "trade",
+  "caption": "Bellows fixed to the hull of a river boat, to be inflated when the vessel meets a sandbar. It was never manufactured. The inventor remains the only President to hold a patent.",
+  "note": "Like the owner of this frame, the applicant was a lawyer with a side project.",
+  "pdf_page": 1,
+  "crop_box": [
+   270,
+   432,
+   2066,
+   3269
+  ]
+ },
+ {
+  "number": "8,080",
+  "title": "Improved process for the artificial production of ice",
+  "inventor": "John Gorrie",
+  "granted": "1851-05-06",
+  "theme": "florida",
+  "caption": "A machine that makes ice by compressing air and letting it expand, built by a Florida physician to cool his fever patients. It is the reason Florida is inhabited.",
+  "note": "The owner of this frame was raised in the result.",
+  "pdf_page": 1,
+  "crop_box": [
+   390,
+   1147,
+   1946,
+   2869
+  ]
+ },
+ {
+  "number": "808,897",
+  "title": "Apparatus for treating air",
+  "inventor": "Willis H. Carrier",
+  "granted": "1906-01-02",
+  "theme": "florida",
+  "caption": "An apparatus that washes air with a spray of water to govern its humidity and temperature. It was first installed for the comfort of a printing plant, not of people.",
+  "note": "South Florida remains its most grateful customer.",
+  "pdf_page": 1,
+  "crop_box": [
+   359,
+   405,
+   1896,
+   1217
+  ]
+ },
+ {
+  "number": "2,485,039",
+  "title": "Diving unit",
+  "inventor": "Jacques-Yves Cousteau and Emile Gagnan",
+  "granted": "1949-10-18",
+  "theme": "florida",
+  "caption": "A regulator that feeds a diver air at the pressure of the surrounding water, on demand, from tanks on his back. The diver is thereby freed from the surface and from good sense.",
+  "note": "Popular off the coast where the owner of this frame grew up.",
+  "pdf_page": 1,
+  "crop_box": [
+   347,
+   659,
+   1529,
+   1961
+  ]
+ },
+ {
+  "number": "1,394,450",
+  "title": "Bread-toaster",
+  "inventor": "Charles P. Strite",
+  "granted": "1921-10-18",
+  "theme": "minnesota",
+  "caption": "A toaster that browns both sides of the bread at once and ejects it by spring when a timer runs out. The inventor was tired of burnt toast in a factory lunchroom.",
+  "note": "Out of Minneapolis, and more dependable in January than the football team.",
+  "pdf_page": 1,
+  "crop_box": [
+   316,
+   764,
+   1760,
+   1717
+  ]
+ },
+ {
+  "number": "1,760,820",
+  "title": "Adhesive tape",
+  "inventor": "Richard G. Drew",
+  "granted": "1930-05-27",
+  "theme": "minnesota",
+  "caption": "A transparent cellulose tape coated with a pressure-sensitive adhesive, developed in St. Paul for sealing packages.",
+  "note": "Also used each winter to hold together the playoff hopes of a certain Minnesota football club.",
+  "pdf_page": 1,
+  "crop_box": [
+   303,
+   645,
+   1595,
+   2017
+  ]
+ },
+ {
+  "number": "3,454,279",
+  "title": "Apparatus for playing a game wherein the players constitute the game pieces",
+  "inventor": "Charles F. Foley and Neil W. Rabens",
+  "granted": "1969-07-08",
+  "theme": "minnesota",
+  "caption": "A vinyl mat of colored circles and a spinner that tells players where to put their hands and feet. The players are the game pieces, as the title warns.",
+  "note": "From Minnesota, where a heap of bodies on a mat is also known as the fourth quarter.",
+  "pdf_page": 1,
+  "crop_box": [
+   355,
+   646,
+   1757,
+   2262
+  ]
+ },
+ {
+  "number": "746,971",
+  "title": "Mold",
+  "inventor": "Italo Marchiony",
+  "granted": "1903-12-15",
+  "theme": "snacks",
+  "caption": "A hinged mold for baking small edible cups with handles, in which ice cream may be served and then eaten along with the evidence.",
+  "note": "No dish is returned. The examiner approves.",
+  "pdf_page": 1,
+  "crop_box": [
+   663,
+   620,
+   1850,
+   1906
+  ]
+ },
+ {
+  "number": "618,428",
+  "title": "Candy-machine",
+  "inventor": "William J. Morrison and John C. Wharton",
+  "granted": "1899-01-31",
+  "theme": "snacks",
+  "caption": "A spinning heated bowl that flings molten sugar through small holes into fine threads. One of the two inventors was a dentist.",
+  "note": "The owner of this frame has a toddler and is advised to keep this away from him.",
+  "pdf_page": 1,
+  "crop_box": [
+   161,
+   483,
+   1759,
+   2355
+  ]
+ },
+ {
+  "number": "3,498,798",
+  "title": "Packaging of chip-type snack food products",
+  "inventor": "Fredric J. Baur and Harold K. Hawley",
+  "granted": "1970-03-03",
+  "theme": "snacks",
+  "caption": "A method of stacking uniformly shaped chips in a sealed cylinder so they arrive unbroken. One of the inventors was pleased enough that part of his ashes were later buried in one.",
+  "note": "The claims do not cover stopping.",
+  "pdf_page": 1,
+  "crop_box": [
+   269,
+   532,
+   1802,
+   2151
+  ]
+ },
+ {
+  "number": "468,258",
+  "title": "Bottle-sealing device",
+  "inventor": "William Painter",
+  "granted": "1892-02-02",
+  "theme": "snacks",
+  "caption": "A crimped metal cap with a cork liner that seals a bottle under pressure and is thrown away after one use. Its inventor later advised a salesman named Gillette to invent something disposable too.",
+  "note": "Recommended for any bottle of Chicago liquor the owner of this frame brings to a party.",
+  "pdf_page": 1,
+  "crop_box": [
+   167,
+   1401,
+   1928,
+   2669
+  ]
+ },
+ {
+  "number": "3,005,282",
+  "title": "Toy building brick",
+  "inventor": "Godtfred Kirk Christiansen",
+  "granted": "1961-10-24",
+  "theme": "toddler",
+  "caption": "A hollow plastic brick with studs on top and tubes inside, so that bricks clamp together and stay clamped. The tubes were the invention.",
+  "note": "The owner of this frame will step on one before 2028.",
+  "pdf_page": 1,
+  "crop_box": [
+   383,
+   648,
+   1102,
+   1206
+  ]
+ },
+ {
+  "number": "2,415,012",
+  "title": "Toy and process of use",
+  "inventor": "Richard T. James",
+  "granted": "1947-01-28",
+  "theme": "toddler",
+  "caption": "A helical spring that walks down a flight of stairs under its own momentum. Discovered when a naval engineer knocked one off a shelf.",
+  "note": "Service life in a house with a toddler: one afternoon.",
+  "pdf_page": 1,
+  "crop_box": [
+   254,
+   1669,
+   1879,
+   2430
+  ]
+ },
+ {
+  "number": "465,588",
+  "title": "Toilet-paper roll",
+  "inventor": "Seth Wheeler",
+  "granted": "1891-12-22",
+  "theme": "toddler",
+  "caption": "A roll of wrapping or toilet paper divided into sheets by lines of perforation. The drawing shows the paper hanging over the roll, which settles the matter.",
+  "note": "The owner of this frame is advised to check his household for compliance.",
+  "pdf_page": 1,
+  "crop_box": [
+   358,
+   709,
+   1457,
+   2065
+  ]
+ },
+ {
+  "number": "6,281",
+  "title": "Dress-pin",
+  "inventor": "Walter Hunt",
+  "granted": "1849-04-10",
+  "theme": "toddler",
+  "caption": "A pin bent from a single piece of wire, with a coiled spring at one end and a clasp at the other to guard the point. The inventor sold the rights for four hundred dollars to settle a debt.",
+  "note": "Still the only thing between a diaper and disaster.",
+  "pdf_page": 1,
+  "crop_box": [
+   274,
+   385,
+   2106,
+   2250
+  ]
+ },
+ {
+  "number": "2,882,858",
+  "title": "Sanitary appliance for birds",
+  "inventor": "Bertha A. Dlugi",
+  "granted": "1959-04-21",
+  "theme": "toddler",
+  "caption": "A harness for a parakeet or similar pet bird, fitted with a pouch to collect droppings while the bird is at liberty in the house.",
+  "note": "The owner of this frame knows a young inventor doing independent research in this field.",
+  "pdf_page": 1,
+  "crop_box": [
+   247,
+   649,
+   1800,
+   2723
+  ]
+ },
+ {
+  "number": "1,448,235",
+  "title": "Portable baby cage",
+  "inventor": "Emma Read",
+  "granted": "1923-03-13",
+  "theme": "toddler",
+  "caption": "A wire cage hung outside a city window, in which an infant may be placed to take the air. The claims are silent on what the infant thinks.",
+  "note": "The owner of this frame has considered it around three in the morning.",
+  "pdf_page": 1,
+  "crop_box": [
+   310,
+   815,
+   1516,
+   2236
+  ]
+ },
+ {
+  "number": "821,393",
+  "title": "Flying-machine",
+  "inventor": "Orville and Wilbur Wright",
+  "granted": "1906-05-22",
+  "theme": "trade",
+  "caption": "A glider steered by twisting its wings and turning its rudder together. The patent covers the control and not the engine, and the brothers spent years suing nearly everyone who flew.",
+  "note": "A reminder that claim drafting is where the money is.",
+  "pdf_page": 1,
+  "crop_box": [
+   485,
+   634,
+   1580,
+   2678
+  ]
+ },
+ {
+  "number": "2,292,387",
+  "title": "Secret communication system",
+  "inventor": "Hedy Kiesler Markey and George Antheil",
+  "granted": "1942-08-11",
+  "theme": "trade",
+  "caption": "A radio guidance system for torpedoes that hops between frequencies in step with its receiver, so that it cannot be jammed. One inventor was a film star, the other a composer, and the synchronizer was a player-piano roll.",
+  "note": "The Navy shelved it. The idea is now in the owner of this frame's phone.",
+  "pdf_page": 1,
+  "crop_box": [
+   264,
+   588,
+   1799,
+   1366
+  ]
+ },
+ {
+  "number": "3,120,606",
+  "title": "Electronic numerical integrator and computer",
+  "inventor": "J. Presper Eckert Jr. and John W. Mauchly",
+  "granted": "1964-02-04",
+  "theme": "trade",
+  "caption": "An electronic machine for arithmetic, built from about eighteen thousand vacuum tubes to compute artillery tables. The patent was later held invalid, which did not slow the industry.",
+  "note": "The owner of this frame now manages its descendants, which talk back.",
+  "pdf_page": 1,
+  "crop_box": [
+   386,
+   641,
+   1957,
+   2779
+  ]
+ },
+ {
+  "number": "5,443,036",
+  "title": "Method of exercising a cat",
+  "inventor": "Kevin T. Amiss and Martin H. Abbott",
+  "granted": "1995-08-22",
+  "theme": "trade",
+  "caption": "A method of exercising a cat by pointing a laser at the floor and moving the beam so that the cat chases it. Granted.",
+  "note": "Cited whenever the owner of this frame is asked what counts as an invention.",
+  "pdf_page": 2,
+  "crop_box": [
+   230,
+   619,
+   2066,
+   1701
+  ]
+ }
+]
