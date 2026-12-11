@@ -18,10 +18,10 @@ Once a week this repository gets up to seven new patents, so that each day of an
 
 ## Steps
 
-0. `python3 tools/doctor.py` must end with `READY`. If it does not, stop and publish nothing.
+0. `python3 tools/doctor.py` must end with `READY`. A missing Python package may be installed with pip, then run it again. If it still does not say `READY`, stop and publish nothing.
 1. `python3 tools/plan.py week` lists seven dates. Each line marked `NEEDS` wants a new patent. The other dates are already taken care of.
 2. For each date that needs one:
-   1. `python3 tools/find.py MM-DD` picks a year, finds that day's patents and writes a sheet of first pages to `work/find/`. Look at the sheet and choose the one with the most interesting, clearest drawing. For other choices add `--seed 2`, or `--year YYYY` with a year from the list it prints.
+   1. `python3 tools/find.py MM-DD` picks a year, finds that day's patents and writes a sheet of first pages to `work/find/`. Look at the sheet and choose the one with the most interesting, clearest drawing. For other choices add `--seed 2`, or `--year YYYY` with a year from the list it prints. It takes under a minute.
    2. `python3 tools/preview.py NUM --head` enlarges the heading. Read the number, the grant date, the inventor and the title off it. `python3 tools/sheet.py NUM --text` prints the patent's description and claims, to write the caption from. The first lines of that text give the inventor's full name and the exact title.
    3. Add it, with the title and name spelled as the patent prints them:
       `python3 tools/add.py --num NUM --granted YYYY-MM-DD --title "..." --inventor "..." --caption "..." --note "..."`

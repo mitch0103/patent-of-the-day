@@ -62,7 +62,7 @@ def main():
     if not years: sys.exit(f"{a.date} never fell on a Tuesday between 1850 and 1979")
     print(f"{a.date} was a patent Tuesday in: {' '.join(map(str, years))}")
     rng = random.Random(f"{a.date}-{a.seed}")
-    year = a.year or rng.choice([y for y in years if 1870 <= y <= 1965] or years)
+    year = a.year or rng.choice([y for y in years if 1870 <= y <= 1940] or years)   # the years with the best drawings
     if year not in years: sys.exit(f"{a.date} was not a Tuesday in {year}")
     target = f"{year}-{a.date}"; issues_path = DATA / "issues.json"
     issues = json.loads(issues_path.read_text()) if issues_path.exists() else {}
