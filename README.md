@@ -6,6 +6,8 @@ One real U.S. patent a day, laid out as an 800x480 four-gray screen for an e-pap
 - `days/MM-DD.json` says which patent that day shows.
 - `data/picks.json` is the list of patents with their captions. `data/plan.json` says which one is on which day.
 - `drawings/` holds the cropped figure for each patent.
+- `fonts/` holds the typeface the frame uses when it draws text itself.
+- `pins/` holds small marker files the frame fetches on four holidays whose date moves from year to year.
 - `tools/` holds the scripts that build everything. `WEEKLY.md` describes the weekly run that adds new patents.
 
 The first 30 patents were checked against their Google Patents records. Every patent added since is checked against the USPTO's own copy of the document: the number and grant date are read off its pages, and must agree with the USPTO's table of patent numbers by year. The captions and examiner's notes are written for this frame and are not part of any patent.
