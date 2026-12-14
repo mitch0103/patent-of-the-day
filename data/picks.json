@@ -723,5 +723,41 @@
   "note": "The owner of this frame had a phase in high school. This is the instrument that phase requires.",
   "by": "hand",
   "added": "2026-12-11"
+ },
+ {
+  "num": "616164",
+  "granted": "1898-12-20",
+  "title": "Trough-Valve",
+  "inventor": "Charlie Elwood Tomlinson",
+  "theme": "weekly",
+  "caption": "A watering trough fed by a pipe from an elevated tank. A float rises with the water until it closes the end of the pipe. As the stock drink, the float falls and the supply resumes.",
+  "note": "The animal's part in the operation is limited to drinking.",
+  "by": "weekly",
+  "added": "2026-12-13",
+  "date": "12-20"
+ },
+ {
+  "num": "1611706",
+  "granted": "1926-12-21",
+  "title": "Night Turning Signal for Vehicles",
+  "inventor": "Edwin Isak Adolphson and William McLean",
+  "theme": "weekly",
+  "caption": "Lamps on each side of the cowl flood the road beside the automobile with light, preferably red, to show at night which way the driver intends to turn. A switch on the dashboard selects the side.",
+  "note": "Pedestrians are screened from the glare and see only the road turn red.",
+  "by": "weekly",
+  "added": "2026-12-13",
+  "date": "12-21"
+ },
+ {
+  "num": "1478650",
+  "granted": "1923-12-25",
+  "title": "Automobile Periscope",
+  "inventor": "Lloyd Hallengren",
+  "theme": "weekly",
+  "caption": "Two tubes run along the automobile, one looking to the rear and one to the front. A lens in each forms an image, which mirrors at the corners carry to a ground-glass screen on the instrument board.",
+  "note": "The screens may be marked Rear and Front, should the driver be uncertain.",
+  "by": "weekly",
+  "added": "2026-12-13",
+  "date": "12-25"
  }
 ]

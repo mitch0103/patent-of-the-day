@@ -1948,5 +1948,95 @@
    322,
    203
   ]
+ },
+ {
+  "num": "616164",
+  "ok": true,
+  "by": "weekly",
+  "title": "Trough-Valve",
+  "issued": "1898-12-20",
+  "inventor_line": "Charlie Elwood Tomlinson",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A watering trough fed by a pipe from an elevated tank. A float rises with the water until it closes the end of the pipe. As the stock drink, the float falls and the supply resumes.",
+  "note": "The animal's part in the operation is limited to drinking.",
+  "granted_label": "Dec. 20, 1898",
+  "mmdd": "12-20",
+  "year": 1898,
+  "number_label": "616,164",
+  "drawing": "drawings/616164.png",
+  "page": 1,
+  "pages": 3,
+  "box": [
+   382,
+   558,
+   2023,
+   1741
+  ],
+  "scale": 5.1,
+  "img": [
+   322,
+   232
+  ]
+ },
+ {
+  "num": "1611706",
+  "ok": true,
+  "by": "weekly",
+  "title": "Night Turning Signal for Vehicles",
+  "issued": "1926-12-21",
+  "inventor_line": "Edwin Isak Adolphson and William McLean",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "Lamps on each side of the cowl flood the road beside the automobile with light, preferably red, to show at night which way the driver intends to turn. A switch on the dashboard selects the side.",
+  "note": "Pedestrians are screened from the glare and see only the road turn red.",
+  "granted_label": "Dec. 21, 1926",
+  "mmdd": "12-21",
+  "year": 1926,
+  "number_label": "1,611,706",
+  "drawing": "drawings/1611706.png",
+  "page": 1,
+  "pages": 3,
+  "box": [
+   359,
+   722,
+   1937,
+   1676
+  ],
+  "scale": 4.9,
+  "img": [
+   322,
+   195
+  ]
+ },
+ {
+  "num": "1478650",
+  "ok": true,
+  "by": "weekly",
+  "title": "Automobile Periscope",
+  "issued": "1923-12-25",
+  "inventor_line": "Lloyd Hallengren",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "Two tubes run along the automobile, one looking to the rear and one to the front. A lens in each forms an image, which mirrors at the corners carry to a ground-glass screen on the instrument board.",
+  "note": "The screens may be marked Rear and Front, should the driver be uncertain.",
+  "granted_label": "Dec. 25, 1923",
+  "mmdd": "12-25",
+  "year": 1923,
+  "number_label": "1,478,650",
+  "drawing": "drawings/1478650.png",
+  "page": 1,
+  "pages": 3,
+  "box": [
+   429,
+   804,
+   1288,
+   2930
+  ],
+  "scale": 6.6,
+  "img": [
+   322,
+   130
+  ]
  }
 ]

@@ -1103,5 +1103,56 @@
    1995,
    1676
   ]
+ },
+ {
+  "number": "616,164",
+  "title": "Trough-Valve",
+  "inventor": "Charlie Elwood Tomlinson",
+  "granted": "1898-12-20",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "A watering trough fed by a pipe from an elevated tank. A float rises with the water until it closes the end of the pipe. As the stock drink, the float falls and the supply resumes.",
+  "note": "The animal's part in the operation is limited to drinking.",
+  "pdf_page": 1,
+  "crop_box": [
+   382,
+   558,
+   2023,
+   1741
+  ]
+ },
+ {
+  "number": "1,611,706",
+  "title": "Night Turning Signal for Vehicles",
+  "inventor": "Edwin Isak Adolphson and William McLean",
+  "granted": "1926-12-21",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "Lamps on each side of the cowl flood the road beside the automobile with light, preferably red, to show at night which way the driver intends to turn. A switch on the dashboard selects the side.",
+  "note": "Pedestrians are screened from the glare and see only the road turn red.",
+  "pdf_page": 1,
+  "crop_box": [
+   359,
+   722,
+   1937,
+   1676
+  ]
+ },
+ {
+  "number": "1,478,650",
+  "title": "Automobile Periscope",
+  "inventor": "Lloyd Hallengren",
+  "granted": "1923-12-25",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "Two tubes run along the automobile, one looking to the rear and one to the front. A lens in each forms an image, which mirrors at the corners carry to a ground-glass screen on the instrument board.",
+  "note": "The screens may be marked Rear and Front, should the driver be uncertain.",
+  "pdf_page": 1,
+  "crop_box": [
+   429,
+   804,
+   1288,
+   2930
+  ]
  }
 ]
