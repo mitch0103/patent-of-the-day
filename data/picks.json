@@ -723,5 +723,65 @@
   "note": "The owner of this frame had a phase in high school. This is the instrument that phase requires.",
   "by": "hand",
   "added": "2026-12-11"
+ },
+ {
+  "num": "251472",
+  "granted": "1881-12-27",
+  "title": "Carriage-Top",
+  "inventor": "Louis Schmetzer",
+  "theme": "weekly",
+  "caption": "A folding top for children's and other carriages. Rollers on the front yoke seat in holes in the side plates, or a ratchet and pawl hold it, so the top stays at any desired position. Coil springs fold it when the lock is released.",
+  "note": "The occupant is not consulted as to the angle.",
+  "by": "weekly",
+  "added": "2026-12-20",
+  "date": "12-27"
+ },
+ {
+  "num": "908235",
+  "granted": "1908-12-29",
+  "title": "Fruit-Picker",
+  "inventor": "Abram E. Frampton",
+  "theme": "weekly",
+  "caption": "A bag hung from a wire loop on the end of a handle. A second wire around its mouth is bent into V-shaped notches, each fitted with a small knife blade. The stem is drawn into a notch and severed, and the fruit drops into the bag.",
+  "note": "Fruit may be pulled or cut, at the operator's discretion.",
+  "by": "weekly",
+  "added": "2026-12-20",
+  "date": "12-29"
+ },
+ {
+  "num": "717188",
+  "granted": "1902-12-30",
+  "title": "Keeper for Fire-Alarm-Box Keys",
+  "inventor": "Cecil E. Gibson",
+  "theme": "weekly",
+  "caption": "A sealed case on the side of a fire-alarm box keeps the door key behind a plate of glass. The glass rests on flanges that serve as anvils for breaking it. The locks are all internal, so the key cannot be taken without leaving evidence.",
+  "note": "The glass is to be struck sharply with a stone or any hard substance.",
+  "by": "weekly",
+  "added": "2026-12-20",
+  "date": "12-30"
+ },
+ {
+  "num": "2227342",
+  "granted": "1940-12-31",
+  "title": "Utility Case",
+  "inventor": "Thaddeus Gustowski",
+  "theme": "weekly",
+  "caption": "A folding case for brushes, combs, soap and cosmetics. Two trays hinged to an upright panel swing down for use, the lower one serving as a stand, and braces hold them open. A mirror hangs at the top of the panel.",
+  "note": "Found convenient for people who live in boarding houses, hotels and the like.",
+  "by": "weekly",
+  "added": "2026-12-20",
+  "date": "12-31"
+ },
+ {
+  "num": "395340",
+  "granted": "1889-01-01",
+  "title": "Fortune-Telling Fan",
+  "inventor": "William McWillie",
+  "theme": "weekly",
+  "caption": "A folding fan with verses printed on its web, for ladies on one side and for gentlemen on the other. Notches in the ribs show a row of numbers. A person selects a number, the fan is opened at it, and the verse on that fold discloses the future lot.",
+  "note": "The accuracy of the fortunes is not among the claims.",
+  "by": "weekly",
+  "added": "2026-12-20",
+  "date": "01-01"
  }
 ]

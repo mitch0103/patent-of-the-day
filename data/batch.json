@@ -1948,5 +1948,155 @@
    322,
    203
   ]
+ },
+ {
+  "num": "251472",
+  "ok": true,
+  "by": "weekly",
+  "title": "Carriage-Top",
+  "issued": "1881-12-27",
+  "inventor_line": "Louis Schmetzer",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A folding top for children's and other carriages. Rollers on the front yoke seat in holes in the side plates, or a ratchet and pawl hold it, so the top stays at any desired position. Coil springs fold it when the lock is released.",
+  "note": "The occupant is not consulted as to the angle.",
+  "granted_label": "Dec. 27, 1881",
+  "mmdd": "12-27",
+  "year": 1881,
+  "number_label": "251,472",
+  "drawing": "drawings/251472.png",
+  "page": 1,
+  "pages": 4,
+  "box": [
+   498,
+   647,
+   1705,
+   1755
+  ],
+  "scale": 3.75,
+  "img": [
+   322,
+   296
+  ]
+ },
+ {
+  "num": "908235",
+  "ok": true,
+  "by": "weekly",
+  "title": "Fruit-Picker",
+  "issued": "1908-12-29",
+  "inventor_line": "Abram E. Frampton",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A bag hung from a wire loop on the end of a handle. A second wire around its mouth is bent into V-shaped notches, each fitted with a small knife blade. The stem is drawn into a notch and severed, and the fruit drops into the bag.",
+  "note": "Fruit may be pulled or cut, at the operator's discretion.",
+  "granted_label": "Dec. 29, 1908",
+  "mmdd": "12-29",
+  "year": 1908,
+  "number_label": "908,235",
+  "drawing": "drawings/908235.png",
+  "page": 1,
+  "pages": 3,
+  "box": [
+   552,
+   664,
+   1438,
+   2446
+  ],
+  "scale": 5.53,
+  "img": [
+   322,
+   160
+  ]
+ },
+ {
+  "num": "717188",
+  "ok": true,
+  "by": "weekly",
+  "title": "Keeper for Fire-Alarm-Box Keys",
+  "issued": "1902-12-30",
+  "inventor_line": "Cecil E. Gibson",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A sealed case on the side of a fire-alarm box keeps the door key behind a plate of glass. The glass rests on flanges that serve as anvils for breaking it. The locks are all internal, so the key cannot be taken without leaving evidence.",
+  "note": "The glass is to be struck sharply with a stone or any hard substance.",
+  "granted_label": "Dec. 30, 1902",
+  "mmdd": "12-30",
+  "year": 1902,
+  "number_label": "717,188",
+  "drawing": "drawings/717188.png",
+  "page": 1,
+  "pages": 3,
+  "box": [
+   220,
+   511,
+   1108,
+   1448
+  ],
+  "scale": 2.76,
+  "img": [
+   322,
+   340
+  ]
+ },
+ {
+  "num": "2227342",
+  "ok": true,
+  "by": "weekly",
+  "title": "Utility Case",
+  "issued": "1940-12-31",
+  "inventor_line": "Thaddeus Gustowski",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A folding case for brushes, combs, soap and cosmetics. Two trays hinged to an upright panel swing down for use, the lower one serving as a stand, and braces hold them open. A mirror hangs at the top of the panel.",
+  "note": "Found convenient for people who live in boarding houses, hotels and the like.",
+  "granted_label": "Dec. 31, 1940",
+  "mmdd": "12-31",
+  "year": 1940,
+  "number_label": "2,227,342",
+  "drawing": "drawings/2227342.png",
+  "page": 1,
+  "pages": 4,
+  "box": [
+   417,
+   732,
+   1303,
+   2055
+  ],
+  "scale": 3.23,
+  "img": [
+   275,
+   410
+  ]
+ },
+ {
+  "num": "395340",
+  "ok": true,
+  "by": "weekly",
+  "title": "Fortune-Telling Fan",
+  "issued": "1889-01-01",
+  "inventor_line": "William McWillie",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A folding fan with verses printed on its web, for ladies on one side and for gentlemen on the other. Notches in the ribs show a row of numbers. A person selects a number, the fan is opened at it, and the verse on that fold discloses the future lot.",
+  "note": "The accuracy of the fortunes is not among the claims.",
+  "granted_label": "Jan. 1, 1889",
+  "mmdd": "01-01",
+  "year": 1889,
+  "number_label": "395,340",
+  "drawing": "drawings/395340.png",
+  "page": 1,
+  "pages": 2,
+  "box": [
+   197,
+   954,
+   1148,
+   2032
+  ],
+  "scale": 3.35,
+  "img": [
+   322,
+   284
+  ]
  }
 ]
