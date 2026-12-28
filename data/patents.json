@@ -1103,5 +1103,107 @@
    1995,
    1676
   ]
+ },
+ {
+  "number": "1,402,013",
+  "title": "Indexed Handle or Handwheel",
+  "inventor": "Karl O. Pfeiffer",
+  "granted": "1922-01-03",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "A faucet handle with a porcelain index button reading Hot or Cold. The button goes in from below and is clamped against a flange by a threaded base, sparing the maker the delicate business of spinning metal over china.",
+  "note": "The button says Cold. The plumbing is under no obligation to agree.",
+  "pdf_page": 1,
+  "crop_box": [
+   440,
+   886,
+   1206,
+   1618
+  ]
+ },
+ {
+  "number": "1,364,239",
+  "title": "Map",
+  "inventor": "Arthur E. Bloomfield",
+  "granted": "1921-01-04",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "A map in the form of a single strip wound on rollers, with parallel sections of a region arranged in one line. Matching letters and numerals on the edges show where a road leaving one section may be found on the next.",
+  "note": "Refolding is abolished. Rewinding is introduced.",
+  "pdf_page": 1,
+  "crop_box": [
+   394,
+   698,
+   1925,
+   2658
+  ]
+ },
+ {
+  "number": "2,027,006",
+  "title": "Program Clock",
+  "inventor": "Fritz Hugh Thomas",
+  "granted": "1936-01-07",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "A clock whose face is ringed with detachable segments naming the parts of a theater program, each as long as its running time. An extended hour hand sweeps over them to show what is now being shown and how soon the feature begins.",
+  "note": "Arriving in the middle of the picture is henceforth a choice.",
+  "pdf_page": 1,
+  "crop_box": [
+   278,
+   678,
+   1879,
+   2630
+  ]
+ },
+ {
+  "number": "1,942,772",
+  "title": "Figure Wheeled Toy",
+  "inventor": "Harold R. Rahm",
+  "granted": "1934-01-09",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "A pull toy in which a rabbit rides a wheeled platform. A crank on the rear axle slides the body back and forth while pivoted hind legs rock it, so that the animal appears to hop as it is drawn along.",
+  "note": "The rabbit hops continuously and arrives exactly when the cart does.",
+  "pdf_page": 1,
+  "crop_box": [
+   394,
+   777,
+   1716,
+   1813
+  ]
+ },
+ {
+  "number": "1,327,363",
+  "title": "Louvre-Blind",
+  "inventor": "Percy H. Wilson and Charles H. Sapper",
+  "granted": "1920-01-06",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "A window blind whose slats are carried on jointed tapes of rigid metal links, each slat held by a removable spring clip. Chains over sprockets raise the blind, and a worm gear tilts the slats until they overlap.",
+  "note": "A slat may be removed and replaced without disturbing the others.",
+  "pdf_page": 1,
+  "crop_box": [
+   348,
+   749,
+   1647,
+   2709
+  ]
+ },
+ {
+  "number": "395,775",
+  "title": "Clothes-Drier",
+  "inventor": "Francis Jefferson French",
+  "granted": "1889-01-08",
+  "added": "weekly",
+  "theme": "weekly",
+  "caption": "A wall-mounted clothes drier whose arms fan out from a frame on a sliding head. The head is let down to hang the wash, then raised out of reach, where a spring catches in a notch. When idle, the arms fold together.",
+  "note": "The specification asks that it be bronzed and nickeled, to render it very ornamental.",
+  "pdf_page": 1,
+  "crop_box": [
+   591,
+   869,
+   1879,
+   2504
+  ]
  }
 ]

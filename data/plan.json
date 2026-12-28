@@ -8,32 +8,32 @@
   "kind": "keeper"
  },
  "01-03": {
-  "num": "1426824",
-  "kind": "filler"
+  "num": "1402013",
+  "kind": "weekly"
  },
  "01-04": {
-  "num": "2415012",
-  "kind": "filler"
+  "num": "1364239",
+  "kind": "weekly"
  },
  "01-05": {
   "num": "748626",
   "kind": "keeper"
  },
  "01-06": {
-  "num": "430388",
-  "kind": "filler"
+  "num": "1327363",
+  "kind": "weekly"
  },
  "01-07": {
-  "num": "2741146",
-  "kind": "filler"
+  "num": "2027006",
+  "kind": "weekly"
  },
  "01-08": {
-  "num": "2485039",
-  "kind": "filler"
+  "num": "395775",
+  "kind": "weekly"
  },
  "01-09": {
-  "num": "3287649",
-  "kind": "filler"
+  "num": "1942772",
+  "kind": "weekly"
  },
  "01-10": {
   "num": "2817025",

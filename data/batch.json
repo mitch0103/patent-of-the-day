@@ -1948,5 +1948,185 @@
    322,
    203
   ]
+ },
+ {
+  "num": "1402013",
+  "ok": true,
+  "by": "weekly",
+  "title": "Indexed Handle or Handwheel",
+  "issued": "1922-01-03",
+  "inventor_line": "Karl O. Pfeiffer",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A faucet handle with a porcelain index button reading Hot or Cold. The button goes in from below and is clamped against a flange by a threaded base, sparing the maker the delicate business of spinning metal over china.",
+  "note": "The button says Cold. The plumbing is under no obligation to agree.",
+  "granted_label": "Jan. 3, 1922",
+  "mmdd": "01-03",
+  "year": 1922,
+  "number_label": "1,402,013",
+  "drawing": "drawings/1402013.png",
+  "page": 1,
+  "pages": 3,
+  "box": [
+   440,
+   886,
+   1206,
+   1618
+  ],
+  "scale": 2.38,
+  "img": [
+   322,
+   308
+  ]
+ },
+ {
+  "num": "1364239",
+  "ok": true,
+  "by": "weekly",
+  "title": "Map",
+  "issued": "1921-01-04",
+  "inventor_line": "Arthur E. Bloomfield",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A map in the form of a single strip wound on rollers, with parallel sections of a region arranged in one line. Matching letters and numerals on the edges show where a road leaving one section may be found on the next.",
+  "note": "Refolding is abolished. Rewinding is introduced.",
+  "granted_label": "Jan. 4, 1921",
+  "mmdd": "01-04",
+  "year": 1921,
+  "number_label": "1,364,239",
+  "drawing": "drawings/1364239.png",
+  "page": 1,
+  "pages": 4,
+  "box": [
+   394,
+   698,
+   1925,
+   2658
+  ],
+  "scale": 4.78,
+  "img": [
+   320,
+   410
+  ]
+ },
+ {
+  "num": "2027006",
+  "ok": true,
+  "by": "weekly",
+  "title": "Program Clock",
+  "issued": "1936-01-07",
+  "inventor_line": "Fritz Hugh Thomas",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A clock whose face is ringed with detachable segments naming the parts of a theater program, each as long as its running time. An extended hour hand sweeps over them to show what is now being shown and how soon the feature begins.",
+  "note": "Arriving in the middle of the picture is henceforth a choice.",
+  "granted_label": "Jan. 7, 1936",
+  "mmdd": "01-07",
+  "year": 1936,
+  "number_label": "2,027,006",
+  "drawing": "drawings/2027006.png",
+  "page": 1,
+  "pages": 4,
+  "box": [
+   278,
+   678,
+   1879,
+   2630
+  ],
+  "scale": 4.97,
+  "img": [
+   322,
+   393
+  ]
+ },
+ {
+  "num": "1942772",
+  "ok": true,
+  "by": "weekly",
+  "title": "Figure Wheeled Toy",
+  "issued": "1934-01-09",
+  "inventor_line": "Harold R. Rahm",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A pull toy in which a rabbit rides a wheeled platform. A crank on the rear axle slides the body back and forth while pivoted hind legs rock it, so that the animal appears to hop as it is drawn along.",
+  "note": "The rabbit hops continuously and arrives exactly when the cart does.",
+  "granted_label": "Jan. 9, 1934",
+  "mmdd": "01-09",
+  "year": 1934,
+  "number_label": "1,942,772",
+  "drawing": "drawings/1942772.png",
+  "page": 1,
+  "pages": 3,
+  "box": [
+   394,
+   777,
+   1716,
+   1813
+  ],
+  "scale": 4.11,
+  "img": [
+   322,
+   252
+  ]
+ },
+ {
+  "num": "1327363",
+  "ok": true,
+  "by": "weekly",
+  "title": "Louvre-Blind",
+  "issued": "1920-01-06",
+  "inventor_line": "Percy H. Wilson and Charles H. Sapper",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A window blind whose slats are carried on jointed tapes of rigid metal links, each slat held by a removable spring clip. Chains over sprockets raise the blind, and a worm gear tilts the slats until they overlap.",
+  "note": "A slat may be removed and replaced without disturbing the others.",
+  "granted_label": "Jan. 6, 1920",
+  "mmdd": "01-06",
+  "year": 1920,
+  "number_label": "1,327,363",
+  "drawing": "drawings/1327363.png",
+  "page": 1,
+  "pages": 7,
+  "box": [
+   348,
+   749,
+   1647,
+   2709
+  ],
+  "scale": 4.78,
+  "img": [
+   272,
+   410
+  ]
+ },
+ {
+  "num": "395775",
+  "ok": true,
+  "by": "weekly",
+  "title": "Clothes-Drier",
+  "issued": "1889-01-08",
+  "inventor_line": "Francis Jefferson French",
+  "checked": "uspto document",
+  "theme": "weekly",
+  "body": "A wall-mounted clothes drier whose arms fan out from a frame on a sliding head. The head is let down to hang the wash, then raised out of reach, where a spring catches in a notch. When idle, the arms fold together.",
+  "note": "The specification asks that it be bronzed and nickeled, to render it very ornamental.",
+  "granted_label": "Jan. 8, 1889",
+  "mmdd": "01-08",
+  "year": 1889,
+  "number_label": "395,775",
+  "drawing": "drawings/395775.png",
+  "page": 1,
+  "pages": 5,
+  "box": [
+   591,
+   869,
+   1879,
+   2504
+  ],
+  "scale": 4.0,
+  "img": [
+   322,
+   409
+  ]
  }
 ]
